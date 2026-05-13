@@ -1,0 +1,20 @@
+# Runtime state (per-issue workspaces and agent logs are recreated on each run)
+workspaces/
+logs/
+
+# Secrets — your Linear API key lives here, never commit it
+.env
+
+# Live WORKFLOW.md is per-user config (copy from WORKFLOW.example.md)
+WORKFLOW.md
+
+# Local bare repos used by the demo (each user generates their own via scripts/setup-demo.sh)
+demo/*.git/
+# Nested git in the demo output dir — keep the source as a showcase, drop its history
+demo/*-final/.git/
+
+# Python / OS noise
+__pycache__/
+*.pyc
+.DS_Store
+tmp-issues.json
